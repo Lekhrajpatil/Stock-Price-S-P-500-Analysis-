@@ -1,0 +1,26 @@
+[theme]
+primaryColor = "#4285F4"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F2F6"
+textColor = "#262730"
+font = "sans serif"
+
+[client]
+showErrorDetails = true
+maxUploadSize = 200
+
+[server]
+maxUploadSize = 200
+enableXsrfProtection = true
+headless = true
+port = 8501
+
+[logger]
+level = "info"
+
+[client.toolbarMode]
+# Options: "minimal" or "auto"
+toolbarMode = "auto"
+
+[deprecation]
+showPyplotGlobalUse = false
